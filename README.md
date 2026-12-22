@@ -20,4 +20,5 @@ Experience includes projects previously listed on CoinGecko and CoinMarketCap. I
 - Website: https://ezekiellistings.github.io/ezekiel-listings-website/
 - Telegram: https://t.me/EzekielListings
 - X: https://x.com/EzekielListings
+- Medium: https://medium.com/@EzekielListings
 - Email: zekielalexander@gmail.com
