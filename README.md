@@ -21,6 +21,7 @@ Experience includes projects previously listed on CoinGecko and CoinMarketCap. I
 - Telegram: https://t.me/EzekielListings
 - X: https://x.com/EzekielListings
 - Medium: https://medium.com/@EzekielListings
-- Discord: ezekiellistings
+- Discord: ezekiellistings — server: https://discord.gg/rKdcQupgj
 - Quora: https://www.quora.com/profile/Alexander-Ezekiel-6
 - Email: zekielalexander@gmail.com
+- Telegram channel: https://t.me/EzekielListingsHQ
